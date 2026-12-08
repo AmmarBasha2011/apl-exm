@@ -1,0 +1,20 @@
+{
+  "name": "exm",
+  "package": "exm",
+  "version": "1.0.0",
+  "title": "مكتبة exm للغة APL",
+  "description": "مكتبة exm للغة APL. كلمات عربية للغة APL تلف حزمة exm.",
+  "entry": "exm_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "exm"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "exm"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-exm"
+}
